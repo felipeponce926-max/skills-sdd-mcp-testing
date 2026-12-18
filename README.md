@@ -2,7 +2,7 @@
 
 Repertorio de Skills para Arquitectura SDD, Construcción de Servidores MCP (Python FastMCP / TypeScript), Testing E2E con Playwright y Co-Autoría de Especificaciones.
 
-## Skills Incluidas (8)
+## Skills Incluidas (15)
 
 | Skill (`SKILL.md`) | Descripción y Disparador | Comando Upstream (`npx skills`) |
 | :--- | :--- | :--- |
@@ -14,6 +14,13 @@ Repertorio de Skills para Arquitectura SDD, Construcción de Servidores MCP (Pyt
 | `agent-browser` | Browser automation CLI for AI agents (navigate, forms, screenshots, scrape, QA). | `npx skills add vercel-labs/agent-browser` |
 | `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes. | `npx skills add obra/superpowers --skill systematic-debugging` |
 | `verification-before-completion` | Use when about to claim work is complete — requires verification evidence before success claims. | `npx skills add obra/superpowers --skill verification-before-completion` |
+| `security-and-hardening` | Hardens code against vulnerabilities (input handlers, auth, data flows). | `npx skills add addyosmani/agent-skills --skill security-and-hardening` |
+| `code-review-and-quality` | Conducts multi-axis code review before merging changes. | `npx skills add addyosmani/agent-skills --skill code-review-and-quality` |
+| `security-threat-model` | Repository-grounded threat modeling (trust boundaries, assets, abuse paths). | `npx skills add openai/skills --skill security-threat-model` |
+| `security-best-practices` | Language/framework security best-practice reviews on explicit request. | `npx skills add openai/skills --skill security-best-practices` |
+| `semgrep` | Runs Semgrep security scans with ruleset selection, SARIF merge, and scan modes. | `npx skills add trailofbits/skills --skill semgrep` |
+| `differential-review` | Security-focused differential review of code changes. | `npx skills add trailofbits/skills --skill differential-review` |
+| `audit-context-building` | Build codebase context (assumptions, guarantees, dependencies) before hunting bugs. | `npx skills add trailofbits/skills --skill audit-context-building` |
 
 ## Cómo usar este repositorio en Cursor AI y Gemini CLI
 
