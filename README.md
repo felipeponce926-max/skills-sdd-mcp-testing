@@ -2,7 +2,7 @@
 
 Repertorio de Skills para Arquitectura SDD, Construcción de Servidores MCP (Python FastMCP / TypeScript), Testing E2E con Playwright y Co-Autoría de Especificaciones.
 
-## Skills Incluidas (4)
+## Skills Incluidas (8)
 
 | Skill (`SKILL.md`) | Descripción y Disparador | Comando Upstream (`npx skills`) |
 | :--- | :--- | :--- |
@@ -10,6 +10,10 @@ Repertorio de Skills para Arquitectura SDD, Construcción de Servidores MCP (Pyt
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Python Playwright: verify UI behavior, capture screenshots, and inspect browser console logs. | `npx skills add anthropics/skills --skill webapp-testing` |
 | `doc-coauthoring` | Guide users through a structured three-stage workflow for co-authoring technical specs, RFCs, PRDs, proposals, and decision documents. | `npx skills add anthropics/skills --skill doc-coauthoring` |
 | `find-skills` | Helps users discover, evaluate, and install agent skills from the open agent skills ecosystem (skills.sh and GitHub). | `npx skills add felipeponce926-max/skills-sdd-mcp-testing --skill find-skills` |
+| `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. | `npx skills add anthropics/skills --skill skill-creator` |
+| `agent-browser` | Browser automation CLI for AI agents (navigate, forms, screenshots, scrape, QA). | `npx skills add vercel-labs/agent-browser` |
+| `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes. | `npx skills add obra/superpowers --skill systematic-debugging` |
+| `verification-before-completion` | Use when about to claim work is complete — requires verification evidence before success claims. | `npx skills add obra/superpowers --skill verification-before-completion` |
 
 ## Cómo usar este repositorio en Cursor AI y Gemini CLI
 
