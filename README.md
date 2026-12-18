@@ -2,13 +2,14 @@
 
 Repertorio de Skills para Arquitectura SDD, Construcción de Servidores MCP (Python FastMCP / TypeScript), Testing E2E con Playwright y Co-Autoría de Especificaciones.
 
-## Skills Incluidas (3)
+## Skills Incluidas (4)
 
 | Skill (`SKILL.md`) | Descripción y Disparador | Comando Upstream (`npx skills`) |
 | :--- | :--- | :--- |
 | `mcp-builder` | Step-by-step guide for designing, building, and testing Model Context Protocol (MCP) servers in Python (FastMCP) or TypeScript (@modelcontextprotocol/sdk). | `npx skills add anthropics/skills --skill mcp-builder` |
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Python Playwright: verify UI behavior, capture screenshots, and inspect browser console logs. | `npx skills add anthropics/skills --skill webapp-testing` |
 | `doc-coauthoring` | Guide users through a structured three-stage workflow for co-authoring technical specs, RFCs, PRDs, proposals, and decision documents. | `npx skills add anthropics/skills --skill doc-coauthoring` |
+| `find-skills` | Helps users discover, evaluate, and install agent skills from the open agent skills ecosystem (skills.sh and GitHub). | `npx skills add felipeponce926-max/skills-sdd-mcp-testing --skill find-skills` |
 
 ## Cómo usar este repositorio en Cursor AI y Gemini CLI
 
